@@ -1,5 +1,7 @@
 # opstoolkit-mcp
 
+[![opstoolkit-mcp MCP server](https://glama.ai/mcp/servers/eliosaliba166-bit/opstoolkit-mcp/badges/score.svg)](https://glama.ai/mcp/servers/eliosaliba166-bit/opstoolkit-mcp)
+
 An MCP server that lets AI assistants (Claude Desktop, Cursor, ChatGPT and other MCP clients) call the paid [OpsToolkit Apify Actors](https://apify.com/opstoolkit) directly: business leads, company contacts, email validation, website to markdown, OCR, SEO audits and more.
 
 You bring your own Apify token. Every run is billed to **your** Apify account at the Actor's pay-per-event price, and the Actor author is paid through Apify. This server holds no keys and adds no markup.
@@ -7,6 +9,10 @@ You bring your own Apify token. Every run is billed to **your** Apify account at
 - Node.js 20 or newer, stdio transport, one runtime dependency (`@modelcontextprotocol/sdk`).
 - Each tool calls `POST https://api.apify.com/v2/acts/opstoolkit~<actor>/run-sync-get-dataset-items` and returns the dataset items.
 - Every tool description states its price, so the assistant (and you) can see the cost before a run.
+
+## Try it on Glama
+
+This server is listed on [Glama](https://glama.ai/mcp/servers/eliosaliba166-bit/opstoolkit-mcp). There you can browse its tools and check its quality score, and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before installing it.
 
 ## Setup
 
