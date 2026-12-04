@@ -28,7 +28,7 @@ Edit `claude_desktop_config.json` (Settings, Developer, Edit Config):
   "mcpServers": {
     "opstoolkit": {
       "command": "npx",
-      "args": ["-y", "opstoolkit-mcp"],
+      "args": ["-y", "github:eliosaliba166-bit/opstoolkit-mcp"],
       "env": { "APIFY_TOKEN": "YOUR_APIFY_TOKEN" }
     }
   }
@@ -44,7 +44,7 @@ Add to `.cursor/mcp.json` (project) or `~/.cursor/mcp.json` (global):
   "mcpServers": {
     "opstoolkit": {
       "command": "npx",
-      "args": ["-y", "opstoolkit-mcp"],
+      "args": ["-y", "github:eliosaliba166-bit/opstoolkit-mcp"],
       "env": { "APIFY_TOKEN": "YOUR_APIFY_TOKEN" }
     }
   }
@@ -54,12 +54,12 @@ Add to `.cursor/mcp.json` (project) or `~/.cursor/mcp.json` (global):
 ### npx (any client, or a quick check)
 
 ```bash
-APIFY_TOKEN=YOUR_APIFY_TOKEN npx -y opstoolkit-mcp
+APIFY_TOKEN=YOUR_APIFY_TOKEN npx -y github:eliosaliba166-bit/opstoolkit-mcp
 ```
 
-On Windows PowerShell: `$env:APIFY_TOKEN="YOUR_APIFY_TOKEN"; npx -y opstoolkit-mcp`.
+On Windows PowerShell: `$env:APIFY_TOKEN="YOUR_APIFY_TOKEN"; npx -y github:eliosaliba166-bit/opstoolkit-mcp`.
 
-Until the package is on npm, run it from source: `git clone https://github.com/eliosaliba166-bit/opstoolkit`, then `cd opstoolkit/mcp && npm install && npm run build`, and point your client at `node /path/to/opstoolkit/mcp/dist/index.js`.
+Or run it from source: `git clone https://github.com/eliosaliba166-bit/opstoolkit`, then `cd opstoolkit/mcp && npm install && npm run build`, and point your client at `node /path/to/opstoolkit/mcp/dist/index.js`.
 
 ### Docker
 
