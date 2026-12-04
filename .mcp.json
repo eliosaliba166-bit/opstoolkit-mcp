@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "opstoolkit": {
+      "command": "npx",
+      "args": ["-y", "github:eliosaliba166-bit/opstoolkit-mcp"],
+      "env": { "APIFY_TOKEN": "${APIFY_TOKEN}" }
+    }
+  }
+}
