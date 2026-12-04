@@ -21,7 +21,7 @@ Open Cline's MCP settings file (`cline_mcp_settings.json`, reachable from the MC
   "mcpServers": {
     "opstoolkit": {
       "command": "npx",
-      "args": ["-y", "github:eliosaliba166-bit/opstoolkit-mcp"],
+      "args": ["-y", "opstoolkit-mcp"],
       "env": {
         "APIFY_TOKEN": "YOUR_APIFY_TOKEN",
         "OPSTOOLKIT_MAX_COST_USD": "1"
@@ -33,7 +33,7 @@ Open Cline's MCP settings file (`cline_mcp_settings.json`, reachable from the MC
 }
 ```
 
-On Windows, if Cline cannot launch `npx` directly, use `"command": "cmd"` with `"args": ["/c", "npx", "-y", "github:eliosaliba166-bit/opstoolkit-mcp"]`.
+On Windows, if Cline cannot launch `npx` directly, use `"command": "cmd"` with `"args": ["/c", "npx", "-y", "opstoolkit-mcp"]`.
 
 ## Environment variables
 

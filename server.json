@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.eliosaliba166-bit/opstoolkit-mcp",
+  "description": "Give AI assistants 12 pay-per-result web-data tools (leads, emails, OCR, SEO) via Apify Actors.",
+  "repository": {
+    "url": "https://github.com/eliosaliba166-bit/opstoolkit-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "opstoolkit-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Your Apify API token (console.apify.com/settings/integrations). Runs are billed to your Apify account.",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "OPSTOOLKIT_MAX_COST_USD",
+          "description": "Maximum cost per tool call in USD (default 1).",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
