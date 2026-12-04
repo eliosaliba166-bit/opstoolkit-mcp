@@ -23,28 +23,32 @@
     "node": ">=20"
   },
   "keywords": [
-    "mcp",
-    "model-context-protocol",
     "apify",
-    "opstoolkit",
+    "claude",
+    "cursor",
     "lead-generation",
-    "seo",
+    "leads",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
     "ocr",
-    "rag"
+    "opstoolkit",
+    "rag",
+    "seo"
   ],
   "author": "OpsToolkit",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/eliosaliba166-bit/opstoolkit.git",
-    "directory": "mcp"
+    "url": "git+https://github.com/eliosaliba166-bit/opstoolkit-mcp.git"
   },
-  "homepage": "https://github.com/eliosaliba166-bit/opstoolkit/tree/main/mcp",
+  "homepage": "https://github.com/eliosaliba166-bit/opstoolkit-mcp#readme",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2"
   },
   "devDependencies": {
     "@types/node": "^20.19.0",
     "typescript": "^5.9.3"
-  }
+  },
+  "mcpName": "io.github.eliosaliba166-bit/opstoolkit-mcp"
 }
